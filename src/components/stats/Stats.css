@@ -1,0 +1,196 @@
+.stats {
+  height: 5.6em;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  position: relative;
+  box-sizing: border-box;
+  padding-left: 0.9em;
+  padding-right: 0.9em;
+}
+
+.stats--up {
+  width: 38%;
+  text-align: left;
+  align-self: start;
+  display: flex;
+  flex-direction: row;
+}
+
+.stats--down {
+  width: 38%;
+  text-align: right;
+  align-self: start;
+  display: flex;
+  flex-direction: row;
+}
+
+.own-stats {
+  width: 12em;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+}
+
+.investment {
+  display: flex;
+  flex-direction: column;
+}
+
+.investment__title,
+.potential__title {
+  color: #fff;
+  font-size: 0.55em;
+  line-height: 1em;
+  opacity: 0.7;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.investment__value {
+  color: var(--yellow-color);
+  font-size: 1.5em;
+  display: flex;
+}
+
+.potential__value {
+  color: var(--yellow-color);
+  font-size: 1.8em;
+  display: flex;
+}
+
+.potential__value.left,
+.investment__value.left {
+  justify-content: flex-start;
+}
+
+.potential__value.right,
+.investment__value.right {
+  justify-content: flex-end;
+}
+
+.potential {
+  display: flex;
+  flex-direction: column;
+}
+
+.payout {
+  width: 15em;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  align-items: center;
+}
+
+.payout__title--up,
+.payout__title--down {
+  color: #ffffff;
+  font-size: 0.55em;
+  padding: 0 3.5em;
+  letter-spacing: 0.11em;
+  opacity: 0.8;
+  text-align: center;
+  line-height: 1.2em;
+  text-transform: uppercase;
+}
+
+.payout__value--up,
+.payout__value--down {
+  font-size: 3em;
+  display: flex;
+}
+
+.payout__value--percent {
+  font-size: 0.63em;
+}
+
+.payout--up {
+  color: var(--green-color);
+}
+
+.payout--down {
+  color: var(--red-color);
+}
+
+.investment__value img {
+  margin-left: 0.2em;
+  width: 0.6em;
+}
+
+.potential__value img {
+  margin-left: 0.2em;
+  width: 0.5em;
+}
+
+@media screen and (max-width: 480px) {
+  .stats {
+    height: 11em;
+    padding: 0.8em 1em 1em 0.8em;
+  }
+
+  .own-stats {
+    width: auto;
+    order: 0;
+  }
+
+  .stats--up,
+  .stats--down {
+    flex-direction: column;
+    gap: 1em;
+  }
+
+  .investment {
+    display: none;
+  }
+
+  .potential__title {
+    font-size: 0.8em;
+    letter-spacing: 0.1em;
+  }
+
+  .potential__value {
+    font-size: 3.2em;
+  }
+
+  .potential__value img {
+    margin-left: 0.1em;
+    width: 0.6em;
+  }
+
+  .payout {
+    order: 1;
+    align-items: unset;
+    gap: 0;
+  }
+
+  .payout__value--up,
+  .payout__value--down {
+    font-size: 3.5em;
+    align-items: right;
+  }
+
+  .payout__value--down {
+    justify-content: end;
+  }
+
+  .payout__value--percent {
+    font-size: 1em;
+  }
+
+  .payout__title--up,
+  .payout__title--down {
+    padding: 0;
+    font-size: 0.8em;
+  }
+
+  .payout__title--up {
+    text-align: left;
+  }
+
+  .payout__title--down {
+    text-align: right;
+  }
+}

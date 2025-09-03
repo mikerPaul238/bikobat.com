@@ -1,0 +1,36 @@
+<svg width="54" height="54" viewBox="0 0 54 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_i_84_797)">
+<rect width="54" height="54" rx="27" fill="#1C2234"/>
+</g>
+<rect x="0.5" y="0.5" width="53" height="53" rx="26.5" stroke="#707BA6"/>
+<g filter="url(#filter1_i_84_797)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M14.9955 21.327C14.9976 21.3291 15.0011 21.3276 15.0011 21.3247C15.0054 19.4843 16.4923 18 18.3337 18H33.8858C35.7187 18 37.2184 19.4886 37.2184 21.3326V36.8847C37.2184 37.2846 36.9851 37.6623 36.6296 37.8623C36.2631 38.0511 35.8298 38.0289 35.4854 37.8067C32.4073 35.7498 28.7882 34.6519 25.086 34.6519H18.3226C16.4785 34.6519 14.99 33.1522 14.99 31.3193V21.3293C14.99 21.3264 14.9935 21.325 14.9955 21.327ZM20.5554 24.1098C19.3224 24.1098 18.3337 25.0984 18.3337 26.3315C18.3337 27.5534 19.3224 28.5532 20.5554 28.5532C21.7774 28.5532 22.7772 27.5534 22.7772 26.3315C22.7772 25.0984 21.7774 24.1098 20.5554 24.1098ZM23.888 26.3315C23.888 25.0984 24.8767 24.1098 26.1097 24.1098C27.3317 24.1098 28.3315 25.0984 28.3315 26.3315C28.3315 27.5534 27.3317 28.5532 26.1097 28.5532C24.8767 28.5532 23.888 27.5534 23.888 26.3315ZM31.6641 24.1098C30.431 24.1098 29.4423 25.0984 29.4423 26.3315C29.4423 27.5534 30.431 28.5532 31.6641 28.5532C32.886 28.5532 33.8858 27.5534 33.8858 26.3315C33.8858 25.0984 32.886 24.1098 31.6641 24.1098Z" fill="url(#paint0_linear_84_797)"/>
+</g>
+<circle cx="36.5" cy="18.5" r="5.5" fill="#8AD603" stroke="#1C2234" stroke-width="2"/>
+<defs>
+<filter id="filter0_i_84_797" x="0" y="0" width="54" height="54" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="8" operator="erode" in="SourceAlpha" result="effect1_innerShadow_84_797"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="3.5"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.462745 0 0 0 0 0.505882 0 0 0 0 0.670588 0 0 0 0.16 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_84_797"/>
+</filter>
+<filter id="filter1_i_84_797" x="14.99" y="18" width="22.2284" height="19.99" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="2"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.16 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_84_797"/>
+</filter>
+<linearGradient id="paint0_linear_84_797" x1="26.1042" y1="18" x2="26.1042" y2="37.99" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FAD991"/>
+<stop offset="1" stop-color="#F5BB72"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,0 +1,109 @@
+/* @tailwind base; */
+/* @tailwind components; */
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: 1.3vw;
+  background-color: #0c0d13;
+  line-height: 1;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  margin: auto;
+}
+
+button {
+  cursor: pointer;
+  background-color: transparent;
+}
+
+:root {
+  --green-color: #8ad603;
+  --red-color: #FF0400;
+  --yellow-color: #F4D56F;
+  --white-color: #ffffff;
+  --background-color: #0C0D13;
+  --background-color-2: #18191F;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+
+.title-1 {
+  font-family: "Barlow Semi Condensed", sans-serif !important;
+  font-style: normal;
+  font-weight: 600;
+}
+
+.title-2 {
+  font-family:"Barlow Semi Condensed", sans-serif !important;
+  font-style: normal;
+}
+
+.title-3 {
+  font-family:"Baloo Paaji", sans-serif !important;
+  font-style: normal;
+}
+
+.display {
+  display: flex !important;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.mobile {
+  display: none !important;
+}
+
+.red {
+  color: var(--red-color);
+}
+
+.green {
+  color: var(--green-color);
+}
+
+@media screen and (max-width: 480px) {
+  body {
+    font-size: 2.428vw;
+  }
+
+  .mobile {
+    display: flex !important;
+  }
+
+  .desktop {
+    display: none !important;
+  }
+}

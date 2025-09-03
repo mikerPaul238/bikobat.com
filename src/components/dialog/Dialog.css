@@ -1,0 +1,30 @@
+.dialog-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 2rem 1.4375rem 2rem 1.5625rem;
+  color: white;
+}
+
+.dialog-content .title {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 45.7px;
+}
+
+@media screen and (max-width: 480px) {
+  .dialog-content {
+    max-width: max-content;
+  }
+
+  .dialog-content .title {
+    line-height: 25.7px;
+    margin-bottom: 12px;
+  }
+}
+
+@media screen and (min-width: 1400px) {
+  .dialog-content {
+    min-width: 392px;
+  }
+}

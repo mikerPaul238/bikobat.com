@@ -1,0 +1,255 @@
+.sidemenu {
+  width: 21em !important;
+  height: 100vh;
+  background-color: var(--background-color);
+  color: var(--white-color);
+  display: flex;
+  flex-direction: column;
+  overflow: scroll;
+}
+
+.sidemenu-header {
+  padding: 1em;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.sidemenu-header .language-icon {
+  margin-right: 10px;
+}
+
+.sidemenu-exit,
+.language {
+  cursor: pointer;
+}
+
+.sidemenu-exit:hover {
+  opacity: 0.6;
+}
+
+.sidemenu-exit img {
+  width: 2.5em;
+}
+
+.language {
+  display: flex;
+  flex-direction: row;
+  gap: 0.6em;
+  align-items: center;
+}
+
+.language img {
+  width: 1.2em;
+}
+
+.language-title {
+  font-size: 0.8em;
+}
+
+.language #down {
+  width: 0.6em;
+  transform: translateY(0.1em);
+}
+
+.sidemenu-user {
+  box-sizing: border-box;
+  width: 90%;
+  margin: 0 1em 1em 1em;
+  padding: 1.2em 1em 1.5em 1em;
+  background: var(--background-color-2);
+  border: 0.1em solid var(--yellow-color);
+  box-shadow: inset 0px 0px 7px 8px rgba(118, 129, 171, 0.12);
+  border-radius: 1em;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5em;
+}
+
+.user {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.user-info-wrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 0.5em;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.3em;
+}
+
+.user-info-wrapper img {
+  width: 2.5em;
+}
+
+.user-id {
+  font-size: 0.8em;
+  font-weight: 500;
+}
+
+.user-rank {
+  font-size: 0.8em;
+}
+
+.user-icon img {
+  width: 5.5em;
+}
+
+.user-link-wrapper {
+  box-sizing: border-box;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.24);
+  border: 0.1em solid #444459;
+  border-radius: 1em;
+  padding: 1em 1.5em 1em 1.5em;
+  font-size: 0.65em;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  line-height: 1.4em;
+  cursor: pointer;
+}
+
+.user-link-wrapper img {
+  width: 1.8em;
+  transform: translateY(0.2em);
+}
+
+.sidemenu-menu {
+  margin: 0.5em 0.5em 0 0.5em;
+}
+
+.sidemenu-item-header {
+  margin-left: 1em;
+  font-size: 0.6em;
+  font-weight: 700;
+  color: #787878;
+}
+
+.sidemenu-item {
+  display: flex;
+  gap: 0.7em;
+}
+
+.sidemenu-item span {
+  font-size: 0.8em;
+}
+
+.sidemenu-item-comming {
+  font-size: 0.7em;
+  font-weight: 600;
+  padding: 0.5em 1em;
+  background: #1c2234;
+  box-shadow: inset 0 0 1em 1em rgba(118, 129, 171, 0.16);
+  border-radius: 1.5em;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.css-cveggr-MuiListItemIcon-root {
+  min-width: 0 !important;
+}
+
+@media screen and (max-width: 480px) {
+  .sidemenu {
+    width: 100vw !important;
+    height: 101vh;
+  }
+
+  .sidemenu-header {
+    padding: 1em 2em 2em 2em;
+  }
+
+  .sidemenu-exit img {
+    width: 4em;
+  }
+
+  .language {
+    gap: 0.8em;
+  }
+
+  .language-title {
+    font-size: 1.6em;
+  }
+
+  .language img {
+    width: 2em;
+  }
+
+  .language #down {
+    width: 1em;
+  }
+
+  .sidemenu-user {
+    box-sizing: border-box;
+    width: 93%;
+    margin: 0 0.5em 1em 1.5em;
+    padding: 2em 1.5em 1.5em 1.5em;
+    background: var(--background-color-2);
+    box-shadow: inset 0px 0px 7px 8px rgba(118, 129, 171, 0.12);
+    border-radius: 2em;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+  }
+
+  .user {
+    padding-bottom: 1em;
+  }
+
+  .user-info {
+    font-size: 2em;
+  }
+
+  .user-icon img {
+    width: 10em;
+  }
+
+  .user-info-wrapper img {
+    width: 5em;
+  }
+
+  .user-info-wrapper {
+    gap: 1.5em;
+  }
+
+  .user-link-wrapper {
+    padding: 2em 2em 2em 2em;
+    font-size: 0.65em;
+    border-radius: 2em;
+  }
+
+  .user-link {
+    font-size: 2.2em;
+    line-height: 1.2em;
+  }
+
+  .user-link-wrapper img {
+    width: 3em;
+    transform: translateY(0.2em);
+  }
+
+  .sidemenu-item {
+    font-size: 3em;
+  }
+
+  .sidemenu-item-header {
+    font-size: 1.4em;
+  }
+
+  .sidemenu-item img {
+    width: 0.7em;
+  }
+
+  .sidemenu-item span {
+    font-size: 0.5em;
+  }
+}

@@ -1,0 +1,79 @@
+.main-container {
+  width: 395px;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  border-radius: 24px;
+}
+
+.title-wallet {
+  font-family: "Barlow-Regular", Helvetica ;
+  font-weight: bold;
+  font-size: 24px ;
+}
+
+.balance-title {
+  font-family: "Barlow-Regular", Helvetica ;
+}
+
+.balance-value {
+  font-weight: bold ;
+  font-family: "Barlow-Regular", Helvetica ;
+}
+
+
+.deposit-button {
+  background: linear-gradient(180deg, #6477F2 0%, #4B64F5 100%);
+  font-weight: bold ;
+  font-family: "Barlow-Regular", Helvetica ;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0em;
+  text-align: center;
+  width: 100%; 
+  height: 48px;
+  border-radius: 24px;
+  margin-bottom: 1em;
+}
+
+.withdraw-button,
+.transfer-button,
+.history-button {
+  background: linear-gradient(0deg, #21212D, #21212D),
+              linear-gradient(0deg, #444459, #444459);
+  font-weight: bold ;
+  font-family: "Barlow-Regular", Helvetica ;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0em;
+  text-align: center;
+  width: 100%; 
+  height: 51px;
+  border-radius: 10px;
+  margin-bottom: 1em; 
+}
+
+@media screen and (max-width: 768px) {
+  .main-container {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    font-family: "Barlow-Regular", Helvetica ;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0px;
+  }
+
+  .deposit-button
+  .withdraw-button,
+  .transfer-button,
+  .history-button {
+    max-width: 100% ;
+  }
+
+  .title-wallet {
+    font-size: 24px;
+  }
+}

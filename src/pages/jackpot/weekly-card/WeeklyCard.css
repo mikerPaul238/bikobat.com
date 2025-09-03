@@ -1,0 +1,69 @@
+.weekly-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  padding: 0 0.5em;
+  font-weight: 400;
+  text-transform: uppercase;
+
+  .weekly-card_image {
+    width: 8em;
+    height: 5em;
+
+    img {
+      width: 100%;
+      height: 100%;
+      aspect-ratio: 5em / 10em;
+      object-fit: contain;
+    }
+  }
+
+  .weekly-card_condition {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 0.25em;
+
+    .content {
+      display: flex;
+      align-items: center;
+      gap: 0.25em;
+    }
+
+    .amount {
+      font-size: 2em;
+    }
+  }
+
+  .weekly-card_participate {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25em;
+
+    .content {
+      display: flex;
+      align-items: center;
+      gap: 0.25em;
+    }
+  }
+
+  .weekly-card_rank {
+    display: flex;
+    flex-direction: column;
+
+    .amount {
+      font-size: 2em;
+    }
+  }
+
+  .weekly-card_prize {
+    display: flex;
+    flex-direction: column;
+    text-align: end;
+    
+    .amount {
+      font-size: 2em;
+    }
+  }
+}

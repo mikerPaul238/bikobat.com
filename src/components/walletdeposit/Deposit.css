@@ -1,0 +1,111 @@
+.deposit-container {
+  width: 395px;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  border-radius: 24px;
+}
+
+.title-deposit {
+  font-weight: bold;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 1em;
+  font-size: 24px;
+}
+
+.asset-list {
+  padding: 0.8em;
+  border-radius: 12px;
+  border: 0.1em solid #444459;
+  margin-bottom: 1em;
+}
+
+.asset-list .MuiFormControl-root {
+  width: 100%;
+}
+
+.asset-list .MuiSelect-root {
+  color: #23232E;
+}
+
+.asset-list .MuiSelect-icon {
+  color: white;
+}
+
+.asset-list .MuiInput-underline:before,
+.asset-list .MuiInput-underline:after {
+  border-bottom-color: #23232E;
+}
+
+.asset-list .MuiInputLabel-root {
+  color: #23232E;
+}
+
+.asset-list .MuiMenuItem-root {
+  color: #23232E;
+}
+
+.asset-list .MuiMenuItem-root.Mui-disabled {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.balance-title {
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+}
+
+.exchange-value {
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  margin-top: 0.5em;
+}
+
+.amount-detail {
+  font-size: 16px;
+  padding: 1em;
+  margin-top: 0.5em;
+  border-radius: 12px;
+  border: 0.1em solid #444459;
+  margin-bottom: 1em;
+}
+.deposit {
+  background: linear-gradient(180deg, #6477F2 0%, #4B64F5 100%);
+  width: 100%;
+}
+
+
+@media (max-width: 600px) {
+  .deposit-container {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    font-family: "Barlow-Regular", Helvetica ;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0px;
+  }
+}
+
+@media (max-width: 400px) {
+  .deposit-container {
+    padding: 2em;
+  }
+
+  .title-deposit {
+    font-size: 24px;
+  }
+
+  .balance-title {
+    font-size: 14px;
+  }
+
+  .exchange-value {
+    font-size: 12px;
+  }
+}

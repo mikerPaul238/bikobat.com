@@ -1,0 +1,5 @@
+.table .MuiTableCell-head,
+.table .MuiTableCell-body {
+  border: none;
+  font-size: 1em !important;
+}

@@ -1,0 +1,273 @@
+.weekly-header {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  padding: 1.125em 1.5em 8em;
+  max-height: 20em;
+
+  .header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+  }
+
+  .header-title {
+    font-size: 3.1em;
+  }
+
+  .header-jackpot-switch-btn {
+    width: 12em;
+    height: 2em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0.625em;
+    font-weight: 700;
+    line-height: 24px;
+    font-size: 1.25em;
+    text-transform: uppercase;
+  }
+
+  .header-link {
+    min-width: 5.625em;
+    min-height: 3.375em;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    font-size: 1em;
+    color: white;
+    font-weight: 400;
+    line-height: 1.2em;
+
+    img {
+      object-fit: cover;
+      height: 2.72em;
+      width: 2.72em;
+      aspect-ratio: 1 / 1;
+    }
+  }
+
+  .header-bottom {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    width: 100%;
+    gap: 10em;
+
+    .header-bottom_left {
+      display: flex;
+      gap: 1em;
+
+      .player-avatar {
+        width: 3.8em;
+        height: 3.8em;
+
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          aspect-ratio: 1 / 1;
+        }
+      }
+
+      .player-weekly-status {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5em;
+
+        .title {
+          text-align: start;
+          color: white;
+          font-size: 1em;
+          font-weight: 400;
+          text-transform: uppercase;
+          line-height: 1.2em;
+        }
+      }
+    }
+
+    .trades-wallet-timer-wrap {
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      flex: 1;
+
+      .title {
+        text-transform: uppercase;
+        font-weight: 400;
+        font-size: 1em;
+      }
+
+      .amount,
+      .amt,
+      .hours {
+        font-weight: 700;
+        font-size: 2em;
+      }
+
+      .player-weekly-trades {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+      }
+
+      .jackpot-amt {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+      }
+
+      .jackpot-timer {
+        display: flex;
+        flex-direction: column;
+        align-items: end;
+      }
+    }
+  }
+}
+
+.trades-meter {
+  display: flex;
+  flex-direction: column;
+
+  .bars {
+    display: grid;
+    grid-template-columns: 20% 20% 20% 20% 20%;
+    border: 0.1em solid #9e9e9e;
+    border-radius: 0.3em;
+    overflow: hidden;
+    min-width: 20em;
+
+    .bar {
+      display: flex;
+      flex: 1;
+      padding: 0 0.1em;
+      height: auto !important;
+
+      .fill {
+        height: 0.2em;
+        border-radius: 1em;
+
+        &:first-child {
+          width: 100%;
+        }
+      }
+    }
+  }
+}
+
+.images {
+  display: flex;
+  align-items: center;
+  min-width: 100%;
+  gap: 1.5em;
+}
+
+.progressing {
+  width: 2em;
+  height: 2em;
+
+  .badge-right_icon {
+    transform: scaleX(-1);
+  }
+
+  .badge-left_icon {
+    margin-right: -0.8em;
+  }
+
+  .badge-right_icon {
+    margin-left: -0.8em;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .header-link {
+    display: none !important;
+  }
+
+  .header-jackpot-switch-btn {
+    display: none !important;
+  }
+
+  .trades-meter {
+    gap: 0em;
+  }
+
+  .images {
+    display: flex;
+    gap: .2em !important;
+
+    .progressing {
+      min-width: 4.25em;
+      min-height: 4.25em;
+
+      .badge-left_icon {
+        margin-right: -1em !important;
+      }
+
+      .badge-right_icon {
+        margin-left: -1em !important;
+      }
+    }
+  }
+
+  .header-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 1em !important;
+
+    .header-bottom_left {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      max-width: 15em;
+      margin-left: auto;
+      margin-right: auto;
+
+      .player-weekly-status {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+
+    .trades-wallet-timer-wrap {
+      width: 100%;
+
+      .player-weekly-trades,
+      .jackpot-amt,
+      .jackpot-timer {
+        display: flex;
+        flex-direction: column-reverse !important;
+      }
+    }
+  }
+}
+
+@media screen and (min-width: 600px) {
+  .trades-meter {
+    gap: 0.5em;
+  }
+
+  .images {
+    display: flex;
+    gap: 2em !important;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .trades-meter {
+    gap: 0.5em;
+  }
+
+  .badge-left_icon {
+    margin-right: -0.8em !important;
+  }
+
+  .badge-right_icon {
+    margin-left: -0.8em !important;
+  }
+}

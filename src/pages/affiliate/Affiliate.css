@@ -1,0 +1,48 @@
+.affiliate-table {
+  .MuiTableHead-root {
+    height: 2em;
+    font-size: 1.25em !important;
+  }
+
+  & .MuiTableSortLabel-icon {
+    color: white !important;
+  }
+
+  & .MuiTableSortLabel-iconDirectionAsc {
+    color: white !important;
+  }
+
+  & .MuiTableSortLabel-iconDirectionDesc {
+    color: white !important;
+  }
+
+  .css-mtet53-MuiTableCell-root {
+    border-bottom: none;
+    color: white;
+  }
+
+  .table-item {
+    font-size: 1.2em !important;
+    min-height: 4.7em !important;
+    border: none !important;
+  }
+}
+
+.currency-symbol {
+  font-size: 0.8em;
+}
+
+.nav_bottom {
+  position: fixed;
+  bottom: 0;
+  color: white;
+  min-height: 6em;
+  width: 100%;
+  display: flex;
+  padding: 1.5em 0;
+
+  .link-btn {
+    display: flex;
+    font-size: 1.8em;
+  }
+}

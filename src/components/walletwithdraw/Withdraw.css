@@ -1,0 +1,66 @@
+.withdraw-container {
+  width: 395px;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  border-radius: 24px;
+}
+
+.title-withdraw {
+  font-weight: bold;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 1em;
+  font-size: 24px;
+}
+
+.withdraw-asset {
+  width: 100%;
+  color: #FFFFFF;
+}
+
+.withdraw-asset .MuiSelect-icon {
+  color: white;
+}
+
+.withdraw-list {
+  color: #FFFFFF;
+}
+
+.withdraw-address {
+  border-radius: 12px;
+  border: 0.1em solid #444459;
+  padding: 1em;
+  color: #444459;
+  font-size: 14px;
+}
+
+.withdraw {
+  background: linear-gradient(180deg, #6477F2 0%, #4B64F5 100%);
+  width: 100%;
+}
+
+@media (max-width: 600px) {
+  .withdraw-container {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    font-family: "Barlow-Regular", Helvetica ;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0px;
+  }
+
+  .title-withdraw {
+    font-size: 24px;
+  }
+
+  .withdraw-address,
+  .detail-withdraw {
+    font-size: 12px;
+  }
+}
+

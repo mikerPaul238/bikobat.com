@@ -1,0 +1,30 @@
+.winner-card-list {
+  display: flex;
+  justify-content: center;
+  margin: auto 0;
+  gap: 2.5em;
+}
+
+.action-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 2em;
+  min-width: 12em;
+  flex: 1;
+  border-radius: 0.3em;
+  padding: 1.2em 0.3em;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+@media screen and (max-width: 480px) {
+  .winner-card-list {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .action-link {
+    font-size: 1.8em;
+  }
+}

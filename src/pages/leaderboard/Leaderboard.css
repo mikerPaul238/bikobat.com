@@ -1,0 +1,74 @@
+.leaderboard {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-size: 55px;
+  font-weight: 400;
+  line-height: 71px;
+  text-align: center;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  color: var(--white-color);
+  background-color: var(--background-color);
+  padding: 25px;
+}
+
+.table {
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.table .MuiTableCell-head {
+  color: var(--white-color);
+  background-color: var(--background-color-2);
+  justify-content: center;
+  text-align: center;
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.table .MuiTableCell-body {
+  padding: 20px;
+  color: var(--white-color);
+  justify-content: center;
+  text-align: center;
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: 0em;
+}
+
+.tier_image {
+  width: 70%;
+}
+
+.tier_avatar {
+  width: 25%;
+}
+
+@media screen and (max-width: 480px) {
+  .leaderboard {
+    font-size: 30px;
+    padding: 16px;
+  }
+
+  .table .MuiTableCell-head {
+    justify-content: center;
+    text-align: center;
+    font-size: 9px;
+    font-weight: 200;
+  }
+
+  .table .MuiTableCell-body {
+    padding: 10px;
+    justify-content: center;
+    text-align: center;
+    font-size: 9px;
+    font-weight: 200;
+    letter-spacing: 0em;
+  }
+
+  .tier_image {
+    width: 100%;
+  }
+}

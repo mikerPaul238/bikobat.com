@@ -1,0 +1,9 @@
+.pools-wrap {
+  display: flex;
+  width: 100%;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 99;
+  /* transform: translateY(-15%); */
+}

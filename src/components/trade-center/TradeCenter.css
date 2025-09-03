@@ -1,0 +1,12 @@
+.trade-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+}
+
+@media screen and (max-width: 480px) {
+  .trade-center {
+    height: 95%;
+  }
+}

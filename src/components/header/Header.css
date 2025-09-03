@@ -1,0 +1,200 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 4.8em;
+  max-width: 100vw;
+}
+
+.header-container {
+  padding-left: 1em;
+  padding-right: 1em;
+  background-color: var(--background-color-2);
+}
+
+.header-logo {
+  width: 6em;
+  margin-right: 3em;
+}
+
+.header-logo img {
+  width: 150%;
+  height: 100%;
+}
+
+.header-middle {
+  display: flex;
+  gap: 2em;
+}
+
+.header-balance-box {
+  background-image: url("/svg/header/background.svg");
+  background-repeat: no-repeat;
+  background-size: 101% 101%;
+  width: 26em;
+  height: 5.5em;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  font-family: "Baloo Paaji";
+  font-style: normal;
+  padding: 0 4em 0 4em;
+}
+
+.header-gold-pool,
+.header-wallet {
+  margin: 0;
+}
+
+.header-balance {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-shadow: 0px 2.19024px 4.38048px rgba(0, 0, 0, 0.5);
+}
+
+.header-mybalance {
+  font-weight: 400;
+  font-size: 1em;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.header-balance-number {
+  font-weight: 600;
+  font-size: 2em;
+  color: #f7cf86;
+  letter-spacing: 0.06em;
+  margin: 0;
+  padding: 0;
+}
+
+.header-balance-box img {
+  height: 2.5em;
+}
+
+.header-gold-pool img,
+.header-wallet img,
+.header-btn--left img,
+.header-btn--right img,
+.header-right-group img,
+.header-chat img,
+.header-user-avatar img,
+.header-menu img {
+  height: 2.4em;
+}
+
+.header-btn--left img {
+  transform: translateX(5em);
+  height: 3.2em;
+}
+
+.header-btn--right img {
+  transform: translateX(-5em);
+  height: 3.2em;
+}
+
+.header-right-group {
+  display: flex;
+  gap: 1em;
+}
+
+.header-menu {
+  cursor: pointer;
+  background-color: transparent;
+}
+
+.header-btn--left:hover,
+.header-btn--right:hover,
+.header-chat:hover,
+.header-user-avatar:hover,
+.header-menu:hover,
+.header-gold-pool:hover,
+.header-wallet:hover {
+  opacity: 0.6;
+}
+
+.btn-launch-app {
+  position: absolute !important;
+  width: 9em !important;
+  height: 2em !important;
+  color: #543a16 !important;
+  background: var(--yellow-color) !important;
+  box-shadow: inset 0px 2px 0px rgba(255, 255, 255, 0.16) !important;
+  border-radius: 0.8em !important;
+  font-size: 1.1em !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.btn-launch-app:hover {
+  opacity: 0.6;
+}
+.box_login_wallet {
+  display: none;
+}
+.header_menu_icons {
+  padding: 0 0 10px 0;
+  background-color: var(--background-color-2);
+}
+.header-mobile {
+  display: flex;
+  gap: 2rem;
+}
+
+@media screen and (max-width: 600px) {
+  .header-mobile {
+    display: flex;
+    justify-content: space-around !important;
+    width: 100%;
+    gap: unset;
+  }
+  .header {
+    background-color: var(--background-color-2);
+  }
+  .header div {
+    padding: 2px 0;
+  }
+  .header-gold-pool img,
+  .header-wallet img,
+  .header-btn--left img,
+  .header-btn--right img,
+  .header-right-group img,
+  .header-chat img,
+  .header-user-avatar img,
+  .header-menu img {
+    height: 3.8em;
+  }
+
+  .header-right-group {
+    gap: 1.5em;
+  }
+
+  .header-mybalance {
+    font-size: 1.4em;
+    line-height: 1.2em;
+  }
+
+  .header-balance-number {
+    font-size: 2.6em;
+    font-weight: 500;
+    letter-spacing: 0.03em;
+  }
+
+  .header-balance {
+    align-items: start;
+  }
+
+  .box_login_wallet {
+    display: flex;
+    justify-content: center;
+    background-image: url(/svg/header/icon_arc.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 42%;
+    background-size: 100% 92%;
+  }
+}

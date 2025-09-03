@@ -1,0 +1,30 @@
+.home {
+  display: flex;
+  flex-direction: row;
+  /* align-items: flex-end; */
+  justify-content: space-between;
+  width: 100%;
+  color: white;
+  height: calc(100dvh - 5em);
+  padding: 0.8em;
+  background: var(--background-color);
+}
+
+.home__stats {
+  height: 5.4em;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  position: relative;
+}
+
+@media screen and (max-width: 480px) {
+  .home {
+    justify-content: unset;
+    align-items: center;
+    padding: 0.8em 0;
+    flex-direction: column;
+  }
+}

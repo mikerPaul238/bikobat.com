@@ -1,0 +1,139 @@
+.winner-card.md {
+  min-width: max-content;
+  height: max-content;
+  padding: 2.1em 1em 2.5em;
+}
+
+.winner-card.sm {
+  min-width: 12em;
+  height: max-content;
+  padding: 2.3em 0.2em 2em;
+}
+
+.winner-card {
+  border: 1px solid #89d6036c;
+}
+
+.winner-card-wrapper.card-row {
+  display: flex;
+  margin-top: 0;
+  align-items: center;
+  justify-content: space-around;
+  padding-bottom: 1em;
+  gap: 1em;
+
+  .rank {
+    margin-top: -1em;
+  }
+
+  .winner-content {
+    display: flex;
+  }
+}
+
+.winner-card-wrapper.card-col {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: -5.5em;
+
+  .rank {
+    margin-top: -0.8em;
+  }
+
+  .winner-content {
+    margin-top: 3.5em;
+  }
+
+}
+
+.winner-card {
+  border-radius: 0.8em;
+
+  .rank {
+    img {
+      width: 2.2em;
+      height: 2.2em;
+      object-fit: contain;
+      aspect-ratio: 1 / 1;
+    }
+  }
+
+  .winner-content {
+    z-index: 1;
+    color: white;
+    font-weight: 400;
+    line-height: 1.2em;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+
+    .title {
+      text-transform: uppercase;
+      font-size: 1em;
+    }
+
+    .amount {
+      font-weight: 600;
+      font-size: 3em;
+    }
+
+    .user-id {
+      font-size: 1em;
+    }
+  }
+
+  .winner-avatar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 12em;
+    max-height: 6em;
+
+    .user-avatar {
+      width: 6em;
+      height: 6em;
+      object-fit: cover;
+      aspect-ratio: 1 / 1;
+      margin-top: 3em;
+    }
+
+    .laurel-wreath {
+      width: 8em;
+      height: 8em;
+      aspect-ratio: 1 / 1;
+      object-fit: contain;
+    }
+
+    .laurel-wreath_left {
+      transform: scaleY(-1) rotate(180deg);
+      margin-right: -4em;
+    }
+
+    .laurel-wreath_right {
+      margin-left: -4em;
+    }
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .winner-card {
+    .winner-content {
+      display: flex;
+      gap: 2em !important;
+    }
+
+    .title {
+      font-size: 1.3em !important;
+    }
+
+    .amount {
+      font-size: 4em !important;
+    }
+
+    .user-id {
+      font-size: 1.3em !important;
+    }
+  }
+}
